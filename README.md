@@ -1,8 +1,10 @@
 # 👨‍💻 ShellSecOps | Cybersecurity Portfolio
 
-<p align="center">   <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00FF99\&center=true\&vCenter=true\&width=650\&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning)" alt="Typing animation" /> </p>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning)
 
-<p align="center">   <img src="[https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge](https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge)" alt="OSCP Certified" />   <img src="[https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge](https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge)" alt="VAPT" />   <img src="[https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge](https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge)" alt="ShellSecOps" /> </p>
+![OSCP](https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge)
+![VAPT](https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge)
+![ShellSecOps](https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge)
 
 ---
 
@@ -27,16 +29,16 @@ Through **ShellSecOps**, I document my cybersecurity journey, publish technical 
 
 ## 🛠️ Technical Skills
 
-| Category            | Tools & Technologies             |
-| ------------------- | -------------------------------- |
-| Web Security        | Burp Suite, SQLmap, OWASP Top 10 |
-| Network Enumeration | Nmap, Netcat, Wireshark          |
-| Exploitation        | Metasploit, Searchsploit         |
-| Web Enumeration     | FFUF, Gobuster, Wfuzz            |
-| Password Auditing   | John the Ripper, Hydra           |
-| Active Directory    | Impacket, BloodHound             |
-| Scripting           | Python, Bash                     |
-| Operating Systems   | Kali Linux, Windows              |
+| Category | Tools & Technologies |
+|---|---|
+| Web Security | Burp Suite, SQLmap, OWASP Top 10 |
+| Network Enumeration | Nmap, Netcat, Wireshark |
+| Exploitation | Metasploit, Searchsploit |
+| Web Enumeration | FFUF, Gobuster, Wfuzz |
+| Password Auditing | John the Ripper, Hydra |
+| Active Directory | Impacket, BloodHound |
+| Scripting | Python, Bash |
+| Operating Systems | Kali Linux, Windows |
 
 ## 🏆 Certifications
 
@@ -66,22 +68,24 @@ Currently developing practical web security testing skills through PortSwigger W
 
 ## 📂 Featured Projects
 
-| Project                               | Status      |
-| ------------------------------------- | ----------- |
-| CTF Writeups                          | Ongoing     |
-| Web Application Security Testing      | In Progress |
-| Python Security Tools                 | Planned     |
-| Active Directory Research             | Planned     |
-| Windows Privilege Escalation Research | Planned     |
+| Project | Status |
+|---|---|
+| CTF Writeups | Ongoing |
+| Web Application Security Testing | In Progress |
+| Python Security Tools | Planned |
+| Active Directory Research | Planned |
+| Windows Privilege Escalation Research | Planned |
 
 ## 🌐 Connect With Me
 
-<p align="center">   <a href="[https://github.com/CyberXSanxjay](https://github.com/CyberXSanxjay)">     <img src="[https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   </a>   <a href="[https://www.linkedin.com/in/sanjay-singh-49610816a/](https://www.linkedin.com/in/sanjay-singh-49610816a/)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   </a>   <a href="[https://www.youtube.com/@ShellSecOps](https://www.youtube.com/@ShellSecOps)">     <img src="[https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />   </a> </p>
+[![GitHub](https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge&logo=github)](https://github.com/CyberXSanxjay)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sanjay-singh-49610816a/)
+
+[![YouTube](https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ShellSecOps)
 
 ---
 
-<p align="center">
-&#x20; <b>ShellSecOps</b>
-&#x20; <br>
-&#x20; <i>Securing Systems. One Shell at a Time.</i>
-</p>
+**ShellSecOps**
+
+*Securing Systems. One Shell at a Time.*
