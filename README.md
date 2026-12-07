@@ -1,8 +1,8 @@
 # 👨‍💻 ShellSecOps | Cybersecurity Portfolio
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00FF99\&center=true\&vCenter=true\&width=650\&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning)" alt="Typing animation" /> \</p>
+<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00FF99\&center=true\&vCenter=true\&width=650\&lines=OSCP+Certified+Penetration+Tester;Web+Application+Security;Vulnerability+Assessment+%26+Penetration+Testing;Security+Research+%26+Learning)" alt="Typing animation" /> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge](https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge)" alt="OSCP Certified" />   \<img src="[https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge](https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge)" alt="VAPT" />   \<img src="[https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge](https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge)" alt="ShellSecOps" /> \</p>
+<p align="center">   \<img src="[https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge](https://img.shields.io/badge/OSCP-Certified-00AA66?style=for-the-badge)" alt="OSCP Certified" />   \<img src="[https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge](https://img.shields.io/badge/Focus-VAPT-111111?style=for-the-badge)" alt="VAPT" />   \<img src="[https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge](https://img.shields.io/badge/Brand-ShellSecOps-00FF99?style=for-the-badge)" alt="ShellSecOps" /> \</p>
 
 ---
 
@@ -76,12 +76,12 @@ Currently developing practical web security testing skills through PortSwigger W
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/CyberXSanxjay](https://github.com/CyberXSanxjay)">     \<img src="[https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/sanjay-singh-49610816a/](https://www.linkedin.com/in/sanjay-singh-49610816a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://www.youtube.com/@ShellSecOps](https://www.youtube.com/@ShellSecOps)">     \<img src="[https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />   \</a> \</p>
+<p align="center">   \<a href="[https://github.com/CyberXSanxjay](https://github.com/CyberXSanxjay)">     \<img src="[https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-CyberXSanxjay-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/sanjay-singh-49610816a/](https://www.linkedin.com/in/sanjay-singh-49610816a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://www.youtube.com/@ShellSecOps](https://www.youtube.com/@ShellSecOps)">     \<img src="[https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-ShellSecOps-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />   \</a> \</p>
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<b>ShellSecOps\</b>
 &#x20; \<br>
 &#x20; \<i>Securing Systems. One Shell at a Time.\</i>
-\</p>
+</p>
